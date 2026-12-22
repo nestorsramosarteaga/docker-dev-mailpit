@@ -2,7 +2,7 @@
 
 This repository provides a local SMTP service for the development environment using the [Mailpit](https://github.com/axllent/mailpit) Docker image.
 
-> **Note:** The service uses the shared Docker bridge network `dev-services-network` and is accessible to all other Docker services connected to it (Flow, Nexus, Epiq, ...).
+> **Note:** The service uses the shared Docker bridge network `dev-services-network` and is accessible to all other Docker services connected to it.
 
 ## Prerequisites
 
