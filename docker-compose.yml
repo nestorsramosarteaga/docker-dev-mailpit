@@ -1,0 +1,19 @@
+services:
+  mailpit:
+    image: axllent/mailpit
+    container_name: mailpit
+    networks:
+      - dev-services-network
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+    volumes:
+      - ./mailpit-data:/data
+    environment:
+      MP_DATA_FILE: /data/mailpit.db
+      MP_STORAGE: sqlite
+    restart: always
+
+networks:
+  dev-services-network:
+    external: true
